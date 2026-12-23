@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>DASH X 3D Factory Tour | Cricket Tennis Ball, Meerut</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="canonical" href="https://vinitsharma6433-cpu.github.io/dashx/3d/">
+<link rel="canonical" href="https://dashxvineet.dpdns.org/3d/">
 <meta property="og:title" content="DASH X 3D Factory Tour">
 <meta property="og:description" content="Scroll into the DASH X cricket tennis ball factory in Meerut.">
 <meta property="og:image" content="https://dashxvineet.dpdns.org/gallery-12.jpg">
@@ -187,7 +187,7 @@ footer{padding-block:30px calc(30px + 70px);border-top:1px solid var(--line);col
     <div class="chap" data-i="6">
       <div class="eyebrow">07 · Packing</div>
       <h2>Packed in <span>6s.</span></h2>
-      <p class="sub">Six balls to a pack, ready to go all over India. On Amazon, a pack of 6 is ₹242.</p>
+      <p class="sub">Six balls to a pack, ready to go all over India.</p>
       <div class="btns">
         <a class="btn btn-amz" href="https://www.amazon.in/gp/product/B0H4QG8FKG/ref=cx_skuctr_share_ls_srb?smid=A2B2XOMNRQ5N5T&tag=ShopReferral_21db2881-81d7-4058-ba86-a7e83d1255ed" target="_blank" rel="noopener">Buy on Amazon</a>
         <a class="btn btn-flip" href="https://dl.flipkart.com/dl/product/p/itme?pid=BALHZ5DAYUNTZD82&lid=LSTBALHZ5DAYUNTZD82W6Z0R4" target="_blank" rel="noopener">Buy on Flipkart</a>
@@ -198,10 +198,10 @@ footer{padding-block:30px calc(30px + 70px);border-top:1px solid var(--line);col
       <h2>Get your bill. <span>Place your order.</span></h2>
       <div class="bill">
         <h3>DASH X · Cash memo</h3>
-        <div class="row"><span>Heavy Cricket Tennis Ball<br><small>Pack of 6 · ₹242 each pack</small></span>
+        <div class="row"><span>Heavy Cricket Tennis Ball<br><small>Pack of 6</small></span>
           <span class="qty"><button class="qb" id="qm" type="button" aria-label="One pack less">−</button><b id="qn">1</b><button class="qb" id="qp" type="button" aria-label="One pack more">+</button></span></div>
-        <div class="row tot"><span>Total</span><span id="qt">₹242</span></div>
-        <small>Amazon price. For bulk or dealer rates, message us.</small>
+        <div class="row tot"><span>Total balls</span><span id="qt">6</span></div>
+        <small>Prices change often. We send today's price on WhatsApp.</small>
       </div>
       <div class="btns"><a class="btn btn-wa" id="qwa" href="https://wa.me/919837821341" target="_blank" rel="noopener">Order on WhatsApp</a></div>
     </div>
@@ -276,10 +276,10 @@ lb.addEventListener('click', function (e) { if (e.target === lb) closeLB(); });
 document.addEventListener('keydown', function (e) { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') closeLB(); if (e.key === 'ArrowLeft') step(-1); if (e.key === 'ArrowRight') step(1); });
 
 /* ---------- bill ---------- */
-var qty = 1, PRICE = 242;
+var qty = 1;
 function bill() {
-  document.getElementById('qn').textContent = qty; document.getElementById('qt').textContent = '₹' + (qty * PRICE);
-  document.getElementById('qwa').href = 'https://wa.me/919837821341?text=' + encodeURIComponent('Hi DASH X, I want to order Heavy Cricket Tennis Ball (Pack of 6) x ' + qty + '. Total Rs ' + (qty * PRICE));
+  document.getElementById('qn').textContent = qty; document.getElementById('qt').textContent = qty * 6;
+  document.getElementById('qwa').href = 'https://wa.me/919837821341?text=' + encodeURIComponent('Hi DASH X, I want to order Heavy Cricket Tennis Ball (Pack of 6) x ' + qty + '. Please tell me today\'s price.');
 }
 document.getElementById('qm').onclick = function () { qty = Math.max(1, qty - 1); bill(); };
 document.getElementById('qp').onclick = function () { qty = Math.min(50, qty + 1); bill(); };

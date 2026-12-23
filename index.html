@@ -19,7 +19,10 @@
 <meta property="og:image:alt" content="DASHX maroon cricket tennis ball">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://dashxvineet.dpdns.org/og-card.jpg?v=3">
-<link rel="canonical" href="https://vinitsharma6433-cpu.github.io/dashx/">
+<link rel="canonical" href="https://dashxvineet.dpdns.org/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"DASHX","url":"https://dashxvineet.dpdns.org/","logo":"https://dashxvineet.dpdns.org/dashx-logo.jpg","description":"Cricket tennis ball brand by Nav Durga Sports, Meerut.","parentOrganization":{"@type":"Organization","name":"Nav Durga Sports"},"address":{"@type":"PostalAddress","addressLocality":"Meerut","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"telephone":"+919837821341"}
+</script>
 <meta name="theme-color" content="#0a0a0a">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="icon.png" sizes="512x512" type="image/png">
@@ -42,7 +45,7 @@
     --line:rgba(244,180,0,0.18);
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
   body{
     background:var(--black);
     color:var(--text);
@@ -270,6 +273,25 @@
   .pill.act{border-color:var(--gold);color:var(--gold)}
   .pill.act:hover,.pill.act.on{background:var(--gold);color:#000}
 
+  /* PRICES + DEALER FORM */
+  .price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:36px}
+  .pcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:4px}
+  .pcard h3{font-size:26px;color:#fff}
+  .pcard .pk{color:var(--muted);font-size:15px;margin-bottom:14px}
+  .plink{margin-top:auto;font-weight:700;color:var(--gold);border:1px solid var(--gold);border-radius:6px;padding:11px 14px;text-align:center}
+  .plink:hover{background:var(--gold);color:#000}
+  .dform{max-width:720px;margin:36px auto 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .dform .full{grid-column:1/-1}
+  .dform label{display:block;font-weight:600;color:#fff;font-size:15px;margin-bottom:6px}
+  .dform input,.dform select,.dform textarea{width:100%;font:16px 'Barlow',sans-serif;color:#fff;background:#0a0a0a;border:1px solid #55503a;border-radius:8px;padding:12px}
+  .dform input:focus,.dform select:focus,.dform textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+  .dform [aria-invalid=true]{border-color:#ff7a7a}
+  .dform .err{color:#ff9a9a;font-size:14px;margin-top:4px;min-height:0}
+  .dform button{font-family:'Teko';font-size:26px;font-weight:600;width:100%;padding:12px;border:0;border-radius:8px;background:#25d366;color:#03210f;cursor:pointer}
+  .dform button:hover{filter:brightness(1.1)}
+  .dform .fine{color:var(--muted);font-size:14px;text-align:center}
+  @media(max-width:600px){.dform{grid-template-columns:1fr;padding:20px 16px}}
+
   /* STORY */
   .story{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
   .story img{width:100%;height:100%;min-height:240px;object-fit:cover;display:block}
@@ -282,10 +304,15 @@
     .story .txt{padding:0 22px 28px}
     .product{grid-template-columns:1fr}
     .hero{padding-top:30px}
-    .nav-cta{display:none}
   }
   @media(max-width:480px){
     .nav-gal{display:none}
+    .nav-cta{padding:6px 14px}
+    .fab3d{font-size:14px!important;padding:12px 14px!important}
+  }
+  @media(max-width:370px){
+    .nav a[href="#lab"]{display:none}
+    .nav-cta{white-space:nowrap}
   }
   @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
@@ -299,6 +326,7 @@
     <div style="display:flex;align-items:center;gap:18px">
       <a href="#lab" style="font-family:'Teko';font-size:20px;color:var(--gold)" data-i18n="navLab">Bounce Lab</a>
       <a class="nav-gal" href="#gallery" style="font-family:'Teko';font-size:20px;color:var(--gold)" data-i18n="navGallery">Gallery</a>
+      <a class="nav-gal" href="#prices" style="font-family:'Teko';font-size:20px;color:var(--gold)">Prices</a>
       <a class="nav-gal" href="https://dashx-store-api.onrender.com/" target="_blank" rel="noopener" style="font-family:'Teko';font-size:20px;color:var(--gold)">Official Store</a>
       <a class="nav-cta" href="#order" data-i18n="navOrder">Order Now</a>
     </div>
@@ -463,13 +491,25 @@
         <li><b>Build:</b>&nbsp;Rubber core + premium felt cover</li>
         <li><b>Made by:</b>&nbsp;Nav Durga Sports, Meerut</li>
       </ul>
-      <div class="price-line">₹242 <small data-i18n="priceNote">on Amazon — fast delivery all India</small></div>
+      <div class="price-line"><small data-i18n="priceNote">Prices change often. Check the shop buttons below or ask us on WhatsApp.</small></div>
       <div class="cta-row" style="justify-content:flex-start">
         <a class="btn btn-flip" href="https://dl.flipkart.com/dl/product/p/itme?pid=BALHZ5DAYUNTZD82&lid=LSTBALHZ5DAYUNTZD82W6Z0R4" target="_blank" rel="noopener">🛒 Buy Now<span class="spin-ball" aria-hidden="true"></span></a>
         <a class="btn btn-amz" href="https://www.amazon.in/gp/product/B0H4QG8FKG/ref=cx_skuctr_share_ls_srb?smid=A2B2XOMNRQ5N5T&tag=ShopReferral_21db2881-81d7-4058-ba86-a7e83d1255ed" target="_blank" rel="noopener">📦 Buy Now<span class="spin-ball" aria-hidden="true"></span></a>
         <a class="btn btn-meesho" href="https://meesho.com/dash-x-power-yellow/p/hetayl?_ms=1.3" target="_blank" rel="noopener">🛍️ Buy Now<span class="spin-ball" aria-hidden="true"></span></a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="block wrap" id="prices">
+  <div class="eyebrow">Prices</div>
+  <h2 class="h2">Get Today's Price</h2>
+  <p class="center-sub">Our prices change often, so we share the current rate on WhatsApp.</p>
+  <div class="price-grid">
+    <div class="pcard"><h3>DASHX Heavy</h3><p class="pk">Heavy cricket tennis ball for street, gully, turf and box cricket.</p><a class="plink" href="https://wa.me/919837821341?text=Hi%20DASHX%2C%20please%20tell%20me%20today%27s%20price%20for%20DASHX%20Heavy%20balls." target="_blank" rel="noopener">Ask Heavy price</a></div>
+    <div class="pcard"><h3>DASHX Light</h3><p class="pk">Light cricket tennis ball in red and green cover.</p><a class="plink" href="https://wa.me/919837821341?text=Hi%20DASHX%2C%20please%20tell%20me%20today%27s%20price%20for%20DASHX%20Light%20balls." target="_blank" rel="noopener">Ask Light price</a></div>
+    <div class="pcard"><h3>Bulk &amp; Dealer</h3><p class="pk">For shops, clubs, academies and tournaments.</p><a class="plink" href="#dealer">Fill in the enquiry form</a></div>
   </div>
 </section>
 
@@ -530,17 +570,35 @@ document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeLB
   <div class="wrap">
     <div class="eyebrow">Get Yours</div>
     <h2 class="h2">Order DASHX Today</h2>
-    <p class="center-sub" data-i18n="orderSub">Retail on Flipkart, Amazon or Meesho — safe &amp; fast. Bulk or dealer order? WhatsApp us directly.</p>
+    <p class="center-sub" data-i18n="orderSub">Retail on Flipkart, Amazon or Meesho — safe &amp; fast. Bulk or dealer order? Fill in the enquiry form.</p>
     <div class="cta-row">
       <a class="btn btn-flip" href="https://dl.flipkart.com/dl/product/p/itme?pid=BALHZ5DAYUNTZD82&lid=LSTBALHZ5DAYUNTZD82W6Z0R4" target="_blank" rel="noopener">🛒 Buy on Flipkart<span class="spin-ball" aria-hidden="true"></span></a>
       <a class="btn btn-amz" href="https://www.amazon.in/gp/product/B0H4QG8FKG/ref=cx_skuctr_share_ls_srb?smid=A2B2XOMNRQ5N5T&tag=ShopReferral_21db2881-81d7-4058-ba86-a7e83d1255ed" target="_blank" rel="noopener">📦 Buy on Amazon<span class="spin-ball" aria-hidden="true"></span></a>
       <a class="btn btn-meesho" href="https://meesho.com/dash-x-power-yellow/p/hetayl?_ms=1.3" target="_blank" rel="noopener">🛍️ Buy on Meesho<span class="spin-ball" aria-hidden="true"></span></a>
       <a class="btn btn-flip" href="https://dashx-store-api.onrender.com/" target="_blank" rel="noopener">🏏 DASHX Official Store<span class="spin-ball" aria-hidden="true"></span></a>
       <a class="btn btn-meesho" href="https://www.mystore.in/product/dash-x-extra-duty-cricket-tennis-balls-pack-of-3" target="_blank" rel="noopener">🏬 Buy on Mystore<span class="spin-ball" aria-hidden="true"></span></a>
-      <a class="btn btn-wa" href="https://wa.me/919837821341?text=Hi%20DASHX%2C%20I%20want%20to%20order%20cricket%20tennis%20balls" target="_blank" rel="noopener">💬 Bulk / Dealer — WhatsApp<span class="spin-ball" aria-hidden="true"></span></a>
+      <a class="btn btn-wa" href="#dealer">💬 Bulk / Dealer Enquiry<span class="spin-ball" aria-hidden="true"></span></a>
     </div>
   </div>
 </div>
+
+<!-- DEALER ENQUIRY -->
+<section class="block wrap" id="dealer">
+  <div class="eyebrow">Shops, Clubs &amp; Tournaments</div>
+  <h2 class="h2">Dealer &amp; Bulk Enquiry</h2>
+  <p class="center-sub">Fill in the form and WhatsApp opens with your message ready. Check it and press send.</p>
+  <form class="dform" id="dealerForm" novalidate>
+    <div><label for="dName">Your name</label><input id="dName" autocomplete="name" maxlength="60"><div class="err" id="dNameE" role="alert"></div></div>
+    <div><label for="dPhone">Mobile number</label><input id="dPhone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16"><div class="err" id="dPhoneE" role="alert"></div></div>
+    <div><label for="dCity">City</label><input id="dCity" autocomplete="address-level2" maxlength="60"><div class="err" id="dCityE" role="alert"></div></div>
+    <div><label for="dType">You are a</label><select id="dType"><option>Shop or dealer</option><option>Club or academy</option><option>Tournament organiser</option><option>Other bulk buyer</option></select></div>
+    <div><label for="dBall">Ball type</label><select id="dBall"><option>DASHX Heavy</option><option>DASHX Light</option><option>Heavy and Light</option></select></div>
+    <div><label for="dQty">Number of balls</label><input id="dQty" type="number" inputmode="numeric" min="1" step="1"><div class="err" id="dQtyE" role="alert"></div></div>
+    <div class="full"><label for="dMsg">Message (optional)</label><textarea id="dMsg" rows="3" maxlength="400"></textarea></div>
+    <div class="full"><button type="submit">Send enquiry on WhatsApp</button></div>
+    <p class="full fine">This website does not save your details. They go only in the WhatsApp message you send.</p>
+  </form>
+</section>
 
 <!-- CONTACT -->
 <section class="block wrap" id="contact">
@@ -565,7 +623,7 @@ document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeLB
     </a>
     <a class="cbtn" href="https://www.amazon.in/gp/product/B0H4QG8FKG/ref=cx_skuctr_share_ls_srb?smid=A2B2XOMNRQ5N5T&tag=ShopReferral_21db2881-81d7-4058-ba86-a7e83d1255ed" target="_blank" rel="noopener">
       <span class="em">📦</span>
-      <span><span class="lbl">Amazon Store</span><br><span class="val">₹242 — Pack of 6</span></span>
+      <span><span class="lbl">Amazon Store</span><br><span class="val">Shop DASHX Heavy</span></span>
     </a>
     <a class="cbtn" href="https://meesho.com/dash-x-power-yellow/p/hetayl?_ms=1.3" target="_blank" rel="noopener">
       <span class="em">🛍️</span>
@@ -619,7 +677,7 @@ document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeLB
   <div class="brand" style="justify-content:center;margin-bottom:10px">DASH<b>X</b></div>
   <p>Cricket Tennis Ball · Made for Champions</p>
   <p style="margin-top:6px">A brand by <b>Nav Durga Sports</b>, Meerut, Uttar Pradesh</p>
-  <p style="margin-top:10px;font-size:12px;color:#555">© 2026 DASHX. All rights reserved.</p>
+  <p style="margin-top:10px;font-size:12px;color:#555">© 2026 DASHX. All rights reserved. <a href="privacy.html" style="display:inline-block;padding:10px 6px;color:var(--muted);text-decoration:underline">Privacy</a></p>
   <img src="https://hits.sh/vinitsharma6433-cpu.github.io/dashx.svg?label=Visits&style=flat-square&color=f4b400&labelColor=121212" alt="Number of visits" height="20" loading="eager" style="display:inline-block;margin-top:10px;height:20px;width:auto" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://hits.sh/vinitsharma6433-cpu.github.io/dashx.svg';}else{this.style.display='none';}">
 </footer>
 
@@ -638,11 +696,11 @@ feat1d:"Heavy-weight design for consistent, controlled bounce on any pitch.",
 feat2d:"Premium rubber core and strong felt cover — holds shape through long innings.",
 feat3d:"Street, gully, turf and box cricket. One ball, every ground.",
 feat4d:"20+ years of manufacturing. Quality you can feel off the first delivery.",
-packVal:"6 balls — a full season ready",priceNote:"on Amazon — fast delivery all India",
+packVal:"6 balls — a full season ready",priceNote:"Prices change often. Check the shop buttons below or ask us on WhatsApp.",
 galSub:"Heavy & Light range, packaging and action — in one place.",
 storyTitle:"20+ years, one trademark",
 storyBody:"DASHX is the mark of Nav Durga Sports, Meerut. From rubber core to felt cover, every ball is champion grade — built for gully cricket, built for champions.",
-orderSub:"Retail on Flipkart, Amazon or Meesho — safe & fast. Bulk or dealer order? WhatsApp us directly.",
+orderSub:"Retail on Flipkart, Amazon or Meesho — safe & fast. Bulk or dealer order? Fill in the enquiry form.",
 statPunch:"Punch",statHang:"Hang",stumpHit:"Stumps gone"};
 var HI={statPunch:"Punch",statHang:"Hang",stumpHit:"Stumps gone"};
 var LANG="en";
@@ -851,6 +909,43 @@ var SFX=(function(){
 })();
 </script>
 
-<a href="3d/" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#f4b400;color:#111;font:700 18px/1 Arial,sans-serif;letter-spacing:.04em;padding:13px 20px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.55)">VIEW 3D FACTORY</a>
+<script>
+/* ===== DEALER ENQUIRY: builds a WhatsApp message, stores nothing ===== */
+(function(){
+  var f=document.getElementById('dealerForm');
+  function v(id){return document.getElementById(id).value.trim();}
+  function check(id,ok,msg){var e=document.getElementById(id),m=document.getElementById(id+'E');
+    e.setAttribute('aria-invalid',ok?'false':'true');e.setAttribute('aria-describedby',id+'E');m.textContent=ok?'':msg;return ok?null:e;}
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var digits=v('dPhone').replace(/\D/g,''),q=Number(v('dQty'));
+    var bad=[check('dName',v('dName').length>1,'Enter your name.'),
+      check('dPhone',digits.length>=10&&digits.length<=13,'Enter a 10-digit mobile number.'),
+      check('dCity',v('dCity').length>1,'Enter your city.'),
+      check('dQty',q>=1&&q%1===0,'Enter how many balls you need.')].filter(Boolean);
+    if(bad.length){bad[0].focus();return;}
+    var text='Hi DASHX, I have a bulk enquiry.\n\nName: '+v('dName')+'\nMobile: '+v('dPhone')+'\nCity: '+v('dCity')+'\nI am a: '+v('dType')+
+      '\nBall: '+v('dBall')+'\nQuantity: '+q+' balls'+(v('dMsg')?'\nMessage: '+v('dMsg'):'');
+    if(window.dxCount)dxCount('dealer-form');
+    var url='https://wa.me/919837821341?text='+encodeURIComponent(text);
+    var w=window.open(url,'_blank');if(w)w.opener=null;else location.href=url;
+  });
+})();
+
+/* ===== COUNTING: visits and clicks only, no names or numbers ===== */
+(function(){
+  if(location.hostname!=='dashxvineet.dpdns.org')return;
+  var keep=[];
+  window.dxCount=function(name){var i=new Image();keep.push(i);i.src='https://hits.sh/dashxvineet.dpdns.org/'+name+'.svg';};
+  dxCount('visits');
+  var shops=[['flipkart.com','flipkart'],['amazon.in','amazon'],['meesho.com','meesho'],['mystore.in','mystore'],['dashx-store-api','official-store'],['wa.me','whatsapp']];
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    for(var i=0;i<shops.length;i++)if(a.href.indexOf(shops[i][0])>-1){dxCount(shops[i][1]);return;}
+  });
+})();
+</script>
+
+<a class="fab3d" href="3d/" style="position:fixed;left:16px;bottom:16px;z-index:80;background:#f4b400;color:#111;font:700 18px/1 Arial,sans-serif;letter-spacing:.04em;padding:13px 20px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.55)">VIEW 3D FACTORY</a>
 </body>
 </html>
